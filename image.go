@@ -1,14 +1,15 @@
-// Package dds provides a decoder for the DirectDraw surface format, which is compatible with the image package.
-package dds
+// Package imgdds provides a decoder for the DirectDraw surface format, which is compatible with the image package.
+package imgdds
 
 import (
 	"errors"
 	"fmt"
-	"github.com/robroyd/dds/decoder"
-	"github.com/robroyd/dds/header"
 	"image"
 	"image/color"
 	"io"
+
+	"github.com/erinpentecost/imgdds/decoder"
+	"github.com/erinpentecost/imgdds/header"
 )
 
 // init registers the decoder for the dds image format

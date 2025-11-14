@@ -2,11 +2,12 @@ package decoder
 
 import (
 	"fmt"
-	"github.com/robroyd/dds/decoder/dxt"
-	"github.com/robroyd/dds/decoder/uncompressed"
-	"github.com/robroyd/dds/header"
 	"image"
 	"io"
+
+	"github.com/erinpentecost/imgdds/decoder/dxt"
+	"github.com/erinpentecost/imgdds/decoder/uncompressed"
+	"github.com/erinpentecost/imgdds/header"
 )
 
 // Decoder is the default interface for actual decoding operations.
